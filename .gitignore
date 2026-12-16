@@ -1,0 +1,12 @@
+# Build artifacts
+*.bin
+*.abi
+*.json
+out/
+artifacts/
+cache/
+
+# Chiavi e segreti — MAI committare
+.env
+*.pem
+*.key
